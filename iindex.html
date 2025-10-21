@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация на курс</title>
+  <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+  <form class="form-container">
+    <div class="form-title">Регистрация на курс</div>
+
+    <label for="name">Имя <span class="required">*</span></label>
+    <input id="name" name="name" type="text" placeholder="Введите ваше имя" class="input-valid">
+    <div class="hint">Минимум 3 символа</div>
+
+    <label for="email">Email <span class="required">*</span></label>
+    <input id="email" name="email" type="email" placeholder="Введите ваш email">
+    <div class="hint">Введите действительный email</div>
+
+    <label for="phone">Телефон <span class="required">*</span></label>
+    <input id="phone" name="phone" type="tel" placeholder="Введите ваш телефон">
+    <div class="hint">10 цифр, например, 1234567890</div>
+
+    <label for="course">Выберите курс <span class="required">*</span></label>
+    <div class="select-open">
+      <select id="course" name="course">
+        <option selected>Выберите курс</option>
+        <option>Фотография для начинающих</option>
+        <option>Продвинутый курс</option>
+        <option>Портретная фотография</option>
+      </select>
+    </div>
+    <div class="hint">Выберите подходящий курс</div>
+
+    <label for="comment">Комментарий</label>
+    <textarea id="comment" name="comment" placeholder="Расскажите о вашем опыте в фотографии (опционально)"></textarea>
+    <div class="hint">Опционально, до 500 символов</div>
+
+    <button class="button">Зарегистрироваться</button>
+  </form>
+</body>
+</html>
